@@ -1,0 +1,19 @@
+# Dependências gigantes (o npm install baixa depois)
+node_modules/
+
+# Banco de dados local (não se sobe banco em git)
+*.db
+*.sqlite
+
+# Arquivos de log de erro
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Pasta de build 
+dist/
+build/
+
+# Arquivos de sistema operacional (lixo do mac/windows)
+.DS_Store
+Thumbs.db
